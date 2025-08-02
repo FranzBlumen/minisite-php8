@@ -1,0 +1,1060 @@
+/* ------------------------------------ */
+/*     Estilos de Categorias menu		*/
+/* ------------------------------------ */
+
+body{
+	background:url(../images/fondo.jpg) repeat-x #B5B5B5;
+	margin:0px;
+	padding:0px;
+}
+
+.texto_banners_pie{
+	color:#5e605f;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.texto_banners_pie:hover{
+	color:#deab1e;
+}
+
+.class_tit_bus{
+	color:#5a2978;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-transform:uppercase;
+	text-decoration:none;
+	font-weight:bold;
+}
+.titulo_pie_videos{
+	color:#5a2472;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.titulo_pie_videos:hover{
+	color:#000000;
+
+}
+.texto_pie_videos{
+	color:#6d6e70;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.texto_pie_videos:hover{
+	color:#000000;
+
+}
+.mas_info, .mas_info a, a.mas_info:visited, a.mas_info {
+	color:#5a2472;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-decoration:none;
+}
+
+.titulo_noticias {
+	color:#deab1e;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-transform:uppercase;
+	text-decoration:none;
+}
+
+.texto_noticias {
+	color:#CFD0D4;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-decoration:none;
+
+}
+.fecha_trip_paisadentro{
+	color:#FFFF00;
+	font-family: Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.fecha_trip_noticias {
+	color:#ffffff;
+	font-family: Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.titulo_trip_noticias {
+	color:#ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.podcast_LA {
+	color:#ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+}
+#bullet{
+	right:0px;
+	vertical-align:middle;
+}
+
+
+#menuIzquierda_mapa{
+	width:300px;
+	float:left;
+	display:block;
+	margin:5px;
+	border-top:#A5A5A7 dashed 1px;
+}
+
+
+/*----------------------*/
+/*	1º NIVEL			*/
+/*----------------------*/
+a.menu, a.menu:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 20px;
+	background:url(../images/ico_siguiente.gif) no-repeat left;
+	font-weight:bold;
+}
+a.menu:hover{
+	background-color: #f7f7f7;
+}
+
+a.menuActual, a.menuActual:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 20px;
+	background:url(../images/ico_siguiente.gif) no-repeat left;
+	font-weight:bold;
+}
+a.menuActual:hover{
+  	background-color: #f7f7f7;
+}
+
+
+/*----------------------*/
+/*	2º NIVEL			*/
+/*----------------------*/
+
+a.menu_int, a.menu_int:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 20px;
+}
+a.menu_int:hover{
+	background-color: #f7f7f7;
+}
+
+a.menuActual_int, a.menuActual_int:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 20px;
+}
+a.menuActual_int:hover{
+	background-color: #f7f7f7;
+}
+
+
+/*----------------------*/
+/*	3º NIVEL			*/
+/*----------------------*/
+
+a.menu_sub, a.menu_sub:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 40px;
+	background:url(../images/bullet2.gif) no-repeat left;
+}
+a.menu_sub:hover{
+	background-color: #f7f7f7;
+}
+
+a.menuActual_sub, a.menuActual_sub:visited{
+	display:block;
+	font-family:Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #782FB4;
+	text-decoration: none;
+	margin: 1px;
+	padding: 3px 3px 3px 40px;
+	background:url(../images/ico_siguiente.gif) no-repeat left;
+}
+a.menuActual_sub:hover{
+  	background-color: #f7f7f7;
+}
+
+/* ---------------------------------------	*/
+/*  Estilos de Categorias menu horizontal	*/
+/* ---------------------------------------	*/
+
+#menuH {
+	float:left;
+	width:100%;
+}
+#menuH ul {
+	margin:0px;
+	padding:0px;
+	list-style:none;
+}
+#menuH li {
+	display:inline;
+	margin:0px;
+	padding:0px;
+}
+#menuH a {
+	float:left;
+	background:url("../images/bot_div_v.jpg") no-repeat left top;
+	margin:0px;
+	padding:0px 0px 0px 2px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	white-space:nowrap;
+	text-decoration:none;
+	font-weight:bold;
+	color:#666666;
+	line-height:28px;
+	text-transform:uppercase;
+}
+#menuH a span {
+	float:left;
+	display:block;
+	background:url("../images/bot_fondo1.jpg") repeat-x left top;
+	padding:0px 10px 0px 10px;
+	text-align:center;
+	/*width:95px;*/
+	width:78px;
+}
+    
+#menuH > ul a {width:auto;}
+/* Commented Backslash Hack hides rule from IE5-Mac \*/
+#menuH a span {float:none;}
+/* End IE5-Mac hack */
+
+#menuH a:hover span {
+	color:#000000;
+}
+#menuH #menuHActual a span {
+	background:url("../images/bot_fondo2.jpg") repeat-x left top;
+	color:#000000;
+}
+
+#menuH a:hover span {
+	background:url("../images/bot_fondo2.jpg") repeat-x left top;
+}
+	  
+
+
+
+
+
+
+
+
+.pie_capital, a.pie_capital:visited, a.pie_capital{
+	color:#b9bfbd;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	text-decoration : none;	
+	text-transform:uppercase;
+}
+.pie_capital_actual, a.pie_capital_actual:visited, a.pie_capital_actual{
+	color:#ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	text-decoration : none;	
+	text-transform:uppercase;
+}
+.pie_capital a:hover {
+	color:#FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	text-decoration : none;
+	text-transform:uppercase;
+}
+
+
+/* ---------------------------------------	*/
+/*  Estilos de downloads					*/
+/* ---------------------------------------	*/
+
+
+#downloads{
+	display:block;
+	margin-top:50px;
+	width:48%;
+	float:left;
+}
+
+
+
+/* ---------------------------------------	*/
+/*  Estilos de menu relacionado				*/
+/* ---------------------------------------	*/
+
+
+#menuRelacionado{
+	display:block;
+	margin-top:50px;
+	margin-left:50%;
+	width:48%;
+}
+
+a.menuRel, a.menuRel:visited{
+	display:block;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #003366;
+	text-decoration: none;
+	margin: 0px;
+	padding: 2px;
+	background-image:url(../control_images/div_nav.gif);
+	background-repeat:no-repeat;
+	background-position:left;
+	text-indent:10px;
+}
+a.menuRel:hover{
+	background-color: #f7f7f7;
+	text-decoration: none;
+}
+
+
+
+
+/* ------------------------------------ */
+/*     Estilos de Idioma menu			*/
+/* ------------------------------------ */
+
+#menuIdioma{
+	display:block;
+}
+
+.idioma, a.idioma, a.idioma:visited{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #FFFFFF;
+	text-decoration: none;
+	margin: 0px;
+	padding: 2px;
+}
+a.idioma:hover{
+	color: #CCCCCC;
+	text-decoration: none;
+}
+
+a.idiomaActual, a.idiomaActual:visited{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #003366;
+	font-weight: bold;
+	text-decoration: none;
+	margin: 0px;
+	padding: 2px;
+}
+a.idiomaActual:hover{
+  	background-color: #f7f7f7;
+	text-decoration: none;
+}
+
+/*////////////////////////////////////////////////////////////////////////*/
+/*////////////////////////////////////////////////////////////////////////*/
+/*////////////////////////////////////////////////////////////////////////*/
+/*////////////////////////////////////////////////////////////////////////*/
+
+
+/* ------------------------------------ */
+/*      Estilos de Texto Contenido		*/
+/* ------------------------------------ */
+
+.titulo, .titulo a, .titulo a:visited {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 18px;	
+	color : #575757;
+	text-decoration : none;
+	background:url(../images/ico_flecha_violeta.gif) no-repeat left;
+	padding-left:30px;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+
+.titulo_mouseover {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 18px;	
+	color : #575757;
+	text-decoration : none;
+	background:url(../images/ico_flecha_violeta.gif) no-repeat left;
+	padding-left:30px;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+
+.titulo_mouseover:hover{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 18px;	
+	color : #999999;
+	text-decoration : none;
+	background:url(../images/ico_flecha_violeta.gif) no-repeat left;
+	padding-left:30px;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+
+.subtitulo {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 18px;	
+	color : #782FB4;
+	text-decoration : none;
+}
+.parrafo, .parrafo a, .parrafo td, .parrafo p, .parrafo div, .parrafo span {
+	color:#5f5f5f;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-decoration : none;
+}
+div.pie{
+	padding:10px;
+}
+.pie, .pie a {
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	font-size : 10px;
+	color : #B0B0B2;
+	font-weight:bold;
+	text-decoration : none;
+}
+.pie a:hover {
+	color : #FFFFFF;	
+}
+.etiquetas, .etiquetas a {
+	font-family : Tahoma, Arial, Helvetica, sans-serif;
+	font-size : 12px;
+	color : #782FB4;
+	font-weight:bold;
+	text-decoration : none;
+}
+
+
+.enlaces, a.enlaces:visited, a.enlaces {
+	color:#5a2472;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.enlaces_relacionados, a.enlaces_relacionados:visited, a.enlaces_relacionados {
+	color:#5a2472;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+}
+.enlaces_relacionados:hover, a.enlaces_relacionados:hover{
+	color:#313131;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+}
+
+
+.error {
+	font-family : Tahoma, Arial, Helvetica, sans-serif;
+	font-size : 12px;
+	font-weight : bold;
+	color : #ff0000;
+	text-decoration : none;
+}
+.box {
+	font-size : 12px;
+	border-top: 1px solid #707070;
+	border-left: 1px solid #707070;
+	border-right: 1px solid #CFCFCF;
+	border-bottom: 1px solid #CFCFCF;
+	font-family : Tahoma, Arial, Helvetica, sans-serif;
+	background-color : #FFFFFF;
+	padding:4px;
+}
+.box_mini {
+	font-size : 8pt;
+	font-weight:bold;
+	border : 0px solid #cccccc;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	/*background-color : #f3f2f1;*/
+	background-image:url(../images/fdo_campo_busc.jpg);
+	background-repeat:repeat-x;
+}
+.box_video {
+	font-size : 10pt;
+	border : 0px solid #535353;
+	height:18px;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	/*background-color : #f3f2f1;*/
+	background-image:url(../images/fdo_campo_busc_vid.jpg);
+	background-repeat:repeat-x;
+}
+.bot {
+	/*font-size : 10pt;
+	font-weight : bold;
+	border :0px solid #945c00;
+	color : white;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	background : #ffa619;*/
+	background-image: url(../images/b_login2_ampliado2.gif);
+	background-repeat: no-repeat;
+	color:#FFFFFF;
+	width:150px;
+	height:30px;
+	text-align:center;
+	vertical-align:middle;
+	font-size : 10pt;
+	font-weight : bold;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	border:none;
+	border-width:0px;
+}
+.bot_gris {
+	/*font-size : 10pt;
+	font-weight : bold;
+	border :0px solid #945c00;
+	color : white;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	background : #ffa619;*/
+	background-image: url(../images/b_login2_ampliado_fdo_gris.gif);
+	background-repeat: no-repeat;
+	color:#FFFFFF;
+	width:150px;
+	height:30px;
+	text-align:center;
+	vertical-align:middle;
+	font-size : 10pt;
+	font-weight : bold;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	border:none;
+	border-width:0px;
+}
+.bot2 {
+	background-image: url(../images/b_login.gif);
+	background-repeat: no-repeat;
+	width:107px;
+	height:30px;
+	text-align:center;
+	vertical-align:middle;
+	font-size : 10pt;
+	font-weight : bold;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	border:none;
+	border-width:0px;
+	color:#FFFFFF
+}
+
+.bot2_ampliado {
+	background-image: url(../images/b_login2_ampliado.gif);
+	background-repeat: no-repeat;
+	color:#FFFFFF;
+	width:150px;
+	height:30px;
+	text-align:center;
+	vertical-align:middle;
+	font-size : 10pt;
+	font-weight : bold;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	border:none;
+	border-width:0px;
+}
+
+
+
+/* ------------------------------------ */
+/*      Estilos de Texto Objetos		*/
+/* ------------------------------------ */
+
+
+/* caja de objeto en detalle de objeto  */
+#objetoDetalle{
+	
+}
+/* caja de objeto en listado de objetos */
+#objetoListado{
+	display:block;
+	float:left;
+	width:93px;
+	margin:10px
+}
+
+
+
+/*  listado de objetos  */
+#objListado{
+	display:block;
+	width:100%;
+}
+/*  listado de objetos en vidriera  */
+#objVidriera{
+
+}
+
+/*  item x al x de x  */
+#objPaginadoStatus{
+}
+
+/*  etiqueta de categoria en listado objetos  */
+#objPaginadoEtiquetaSubCat{
+	clear:both;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 16px;
+	color : #cccccc;
+	text-decoration : none;
+}
+
+/*  < antrerior | siguiente >  */
+#objPaginador{
+	clear:both;
+	text-align:center;
+	margin-top:10px;
+}
+a.btnPaginador, a.btnPaginador:visited{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	color: #003366;
+	font-weight:bold;
+	text-decoration:none;
+	margin:0px 10px 0px 10px;
+	padding:0px 10px 0px 10px;
+}
+a.btnPaginador:hover{
+  	background-color: #f7f7f7;
+	text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+.titulo_obj, .titulo_obj a {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 16px;
+	color : #502368;
+	font-weight : bold;
+	text-decoration : none;
+}
+.subtitulo_obj, .subtitulo_obj a {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 12px;
+	font-weight : bold;
+	color : #000000;
+	text-decoration : none;
+}
+.subtituloOver_obj, .subtituloOver_obj a {
+	background-color : #f3f2f1;
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 12px;
+	font-weight : bold;
+	color : #000000;
+	text-decoration : none;
+}
+.parrafo_obj, .parrafo_obj a {
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	font-size : 10px;
+	color : #000000;
+	text-decoration : none;
+}
+.copete_obj, .copete_obj a {
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	font-size : 10px;
+	font-weight : bold;
+	color : #000000;
+	text-decoration : none;
+}
+.copeteOver_obj, .copeteOver_obj a {
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	background-color : #f3f2f1;
+	font-size : 10px;
+	font-weight : bold;
+	color : #000000;
+	text-decoration : none;
+}
+
+
+
+
+
+/* ------------------------------------ */
+/*      Estilos de calendario			*/
+/* ------------------------------------ */
+
+a.linkCalendarioPvd, a.linkCalendarioPvd:visited{
+	display:block;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #FF0000;
+	font-weight:bold;
+	text-decoration: none;
+	padding:3px 3px 3px 5px;
+	width:90%;
+
+}
+a.linkCalendarioPvd:hover{
+	background-color: #660066;
+	color:#FFFFFF;
+	text-decoration: none;
+}
+
+a.linkCalendario, a.linkCalendario:visited{
+	display:block;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #502368;
+	font-weight:bold;
+	text-decoration: none;
+	padding:3px 3px 3px 5px;
+	width:90%;
+
+}
+a.linkCalendario:hover{
+	color:#000000;
+	text-decoration: none;
+}
+
+#calendario{
+	
+}
+
+#celdaMes{
+	height:40px;
+	border:#CCCCCC solid 4px;
+}
+#celdaMes, #celdaMes a{
+	/*background-color:#D3D3D3;
+	width:429px;*/
+	text-align:center;
+	padding:2px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #660066;
+	font-weight: bold;
+	text-decoration: none;
+	text-transform:uppercase;
+	
+}
+
+#celdaSemana{
+	width:73px;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+	font-weight:bold;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#666666;	
+}
+#celdaDia{
+	width:73px;
+	height:60px;
+	background-color:#FFFFFF;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#666666;
+}
+#celdaDiaHoy a{
+	color:#FFFFFF;
+}
+#celdaDiaHoy{
+	width:73px;
+	height:60px;
+	background-color:#660066;
+	float:left;
+	padding:2px;
+	margin:1px;
+	color:#FFFFFF;
+	border:#660066 solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#FFFFFF;
+}
+#celdaDiaOtroMes{
+	width:73px;
+	height:60px;
+	background-color:#FFFFFF;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+}
+
+#calendarioTitulos{
+	color:#FFFF00;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-transform:uppercase;
+	text-decoration:none;
+}
+
+.tituloLinkTipoEvento{
+	color:#FFE318;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+	padding:2px;
+}
+.tituloLinkTipoEvento:hover{
+	color:#FFE318;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration:none;
+	padding:2px;
+}
+#ventanaEvento{
+	position:absolute;
+	display:none;
+	border:#CCCCCC solid 2px;
+	background-color:#FFFFFF;
+	width:230px;
+	z-index:1000;
+}
+#ventanaEventoCiudad{
+	position:absolute;
+	display:none;
+	border:#CCCCCC solid 2px;
+	background-color:#FFFFFF;
+	width:300px;
+	z-index:1000;
+}
+
+#eventoNumeroDia{
+	border-bottom:#660066 solid 8px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:34px;
+	color:#660066;
+	font-weight:bold;
+	text-align:center;
+	padding:7px;
+	background-color:#f3f2f1;
+}
+#eventoTexto{
+	padding:5px;
+}
+/*------------------------------------*/
+
+#celdaMes2{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #404040;
+	font-weight: bold;
+}
+#celdaMes2 a{
+	text-decoration: none;
+}
+#celdaSemana2{
+	width:22px;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+	font-weight:bold;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#FFFF00;
+	text-align:center;
+}
+#celdaDia2{
+	width:22px;
+	height:16px;
+	overflow:hidden;
+	background-color:#FFFFFF;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:bold;
+	color:#666666;
+	text-align:center;
+}
+#celdaDiaHoy2 a{
+	color:#FFFFFF;
+}
+#celdaDiaHoy2{
+	width:22px;
+	height:16px;
+	overflow:hidden;
+	background-color:#660066;
+	float:left;
+	padding:2px;
+	margin:1px;
+	color:#FFFFFF;
+	border:#660066 solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:bold;
+	color:#FFFFFF;
+	text-align:center;
+}
+#celdaDiaOtroMes2{
+	width:22px;
+	height:16px;
+	background-color:#FFFFFF;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#FFFFFF solid 1px;
+}
+/*-----------------------------*/
+
+
+#celdaMes2_int{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #404040;
+	font-weight: bold;
+}
+#celdaMes2_int a{
+	text-decoration: none;
+}
+#celdaSemana2_int{
+	width:85px;
+	float:left;
+	overflow:hidden;
+	padding:2px;
+	margin:1px;
+	border:#cccccc solid 1px;
+	font-weight:bold;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#404040;
+	text-align:center;
+	background-color:#f5f5f5;
+}
+#celdaDia2_int{
+	width:85px;
+	height:85px;
+	overflow:hidden;
+	background-color:#FFFFFF;
+	float:left;
+	padding:2px;
+	margin:1px;
+	border:#cccccc solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:bold;
+	color:#666666;
+	text-align:center;
+}
+#celdaDiaHoy2_int a{
+	color:#FFFFFF;
+}
+#celdaDiaHoy2_int{
+	width:85px;
+	height:85px;
+	overflow:hidden;
+	background-color:#660066;
+	float:left;
+	padding:2px;
+	margin:1px;
+	color:#FFFFFF;
+	border:#660066 solid 1px;
+	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:bold;
+	color:#FFFFFF;
+	text-align:center;
+}
+#celdaDiaOtroMes2_int{
+	width:85px;
+	height:85px;
+	overflow:hidden;
+	background-color:#f5f5f5;
+	border:#f5f5f5 solid 1px;
+	float:left;
+	padding:2px;
+	margin:1px;
+}
+
+
+
+
+
+
+
+/* ------------------------------------ */
+/*      Estilos de galeria				*/
+/* ------------------------------------ */
+
+#fotoMini{
+	width:93px;
+	margin:10px;
+	float:left;
+	display:block;
+	border:#D1D3D0 solid 1px;
+}
+#resultadoAjax{
+	width:492px;
+	display:block;
+	border:#D1D3D0 solid 4px;
+	margin-left:100px;
+	cursor:pointer;
+}
+#objetoListadoGal{
+	position:relative;
+	margin:0px;
+	float:left;
+	margin:0px 1px 5px 0px;
+	/*padding:0px 0px 5px 0px;*/
+	padding:2px;
+	/*border-bottom:#999999 dotted 1px;*/
+	border:#e7e7e7 solid 3px;
+}
+#botonAmpliarGal{
+	position:absolute;
+	bottom:5px;
+	right:0px;
+}

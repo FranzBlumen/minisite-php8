@@ -1,0 +1,98 @@
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-bzip2.php <-- LF PRODUCCION /var/www/html/connections/session adodb-compress-bzip2.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-gzip.php <-- LF PRODUCCION /var/www/html/connections/session adodb-compress-gzip.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession.php <-- LF PRODUCCION /var/www/html/connections/session adodb-cryptsession.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession2.php <-- LF PRODUCCION /var/www/html/connections/session adodb-cryptsession2.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-mcrypt.php <-- LF PRODUCCION /var/www/html/connections/session adodb-encrypt-mcrypt.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-md5.php <-- LF PRODUCCION /var/www/html/connections/session adodb-encrypt-md5.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-secret.php <-- LF PRODUCCION /var/www/html/connections/session adodb-encrypt-secret.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-sha1.php <-- LF PRODUCCION /var/www/html/connections/session adodb-encrypt-sha1.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sess.txt <-- LF PRODUCCION /var/www/html/connections/session adodb-sess.txt
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob.php <-- LF PRODUCCION /var/www/html/connections/session adodb-session-clob.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob2.php <-- LF PRODUCCION /var/www/html/connections/session adodb-session-clob2.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session.php <-- LF PRODUCCION /var/www/html/connections/session adodb-session.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session2.php <-- LF PRODUCCION /var/www/html/connections/session adodb-session2.php
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.mysql.sql <-- LF PRODUCCION /var/www/html/connections/session adodb-sessions.mysql.sql
+2008.04.02 11:48 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.clob.sql <-- LF PRODUCCION /var/www/html/connections/session adodb-sessions.oracle.clob.sql
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.sql <-- LF PRODUCCION /var/www/html/connections/session adodb-sessions.oracle.sql
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\crypt.inc.php <-- LF PRODUCCION /var/www/html/connections/session crypt.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema.xml <-- LF PRODUCCION /var/www/html/connections/session session_schema.xml
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema2.xml <-- LF PRODUCCION /var/www/html/connections/session session_schema2.xml
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-bzip2.php --> www.drsugar.net /www/site/connections/session adodb-compress-bzip2.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-gzip.php --> www.drsugar.net /www/site/connections/session adodb-compress-gzip.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession.php --> www.drsugar.net /www/site/connections/session adodb-cryptsession.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession2.php --> www.drsugar.net /www/site/connections/session adodb-cryptsession2.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-mcrypt.php --> www.drsugar.net /www/site/connections/session adodb-encrypt-mcrypt.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-md5.php --> www.drsugar.net /www/site/connections/session adodb-encrypt-md5.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-secret.php --> www.drsugar.net /www/site/connections/session adodb-encrypt-secret.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-sha1.php --> www.drsugar.net /www/site/connections/session adodb-encrypt-sha1.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sess.txt --> www.drsugar.net /www/site/connections/session adodb-sess.txt
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob.php --> www.drsugar.net /www/site/connections/session adodb-session-clob.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob2.php --> www.drsugar.net /www/site/connections/session adodb-session-clob2.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session.php --> www.drsugar.net /www/site/connections/session adodb-session.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session2.php --> www.drsugar.net /www/site/connections/session adodb-session2.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.mysql.sql --> www.drsugar.net /www/site/connections/session adodb-sessions.mysql.sql
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.clob.sql --> www.drsugar.net /www/site/connections/session adodb-sessions.oracle.clob.sql
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.sql --> www.drsugar.net /www/site/connections/session adodb-sessions.oracle.sql
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\crypt.inc.php --> www.drsugar.net /www/site/connections/session crypt.inc.php
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema.xml --> www.drsugar.net /www/site/connections/session session_schema.xml
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema2.xml --> www.drsugar.net /www/site/connections/session session_schema2.xml
+2008.04.02 12:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\WS_FTP.LOG --> www.drsugar.net /www/site/connections/session WS_FTP.LOG
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-bzip2.php --> 66.96.238.88 /connections/session adodb-compress-bzip2.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-compress-gzip.php --> 66.96.238.88 /connections/session adodb-compress-gzip.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession.php --> 66.96.238.88 /connections/session adodb-cryptsession.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-cryptsession2.php --> 66.96.238.88 /connections/session adodb-cryptsession2.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-mcrypt.php --> 66.96.238.88 /connections/session adodb-encrypt-mcrypt.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-md5.php --> 66.96.238.88 /connections/session adodb-encrypt-md5.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-secret.php --> 66.96.238.88 /connections/session adodb-encrypt-secret.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-encrypt-sha1.php --> 66.96.238.88 /connections/session adodb-encrypt-sha1.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sess.txt --> 66.96.238.88 /connections/session adodb-sess.txt
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob.php --> 66.96.238.88 /connections/session adodb-session-clob.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session-clob2.php --> 66.96.238.88 /connections/session adodb-session-clob2.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session.php --> 66.96.238.88 /connections/session adodb-session.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-session2.php --> 66.96.238.88 /connections/session adodb-session2.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.mysql.sql --> 66.96.238.88 /connections/session adodb-sessions.mysql.sql
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.clob.sql --> 66.96.238.88 /connections/session adodb-sessions.oracle.clob.sql
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\adodb-sessions.oracle.sql --> 66.96.238.88 /connections/session adodb-sessions.oracle.sql
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\crypt.inc.php --> 66.96.238.88 /connections/session crypt.inc.php
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema.xml --> 66.96.238.88 /connections/session session_schema.xml
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\session_schema2.xml --> 66.96.238.88 /connections/session session_schema2.xml
+2008.05.17 16:16 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\session\WS_FTP.LOG --> 66.96.238.88 /connections/session WS_FTP.LOG
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-compress-bzip2.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-compress-bzip2.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-compress-gzip.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-compress-gzip.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-cryptsession.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-cryptsession.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-cryptsession2.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-cryptsession2.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-encrypt-mcrypt.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-encrypt-mcrypt.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-encrypt-md5.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-encrypt-md5.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-encrypt-secret.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-encrypt-secret.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-encrypt-sha1.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-encrypt-sha1.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-sess.txt --> 205.237.194.204 /var/www/minisite/connections/session adodb-sess.txt
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-session-clob.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-session-clob.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-session-clob2.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-session-clob2.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-session.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-session.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-session2.php --> 205.237.194.204 /var/www/minisite/connections/session adodb-session2.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-sessions.mysql.sql --> 205.237.194.204 /var/www/minisite/connections/session adodb-sessions.mysql.sql
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-sessions.oracle.clob.sql --> 205.237.194.204 /var/www/minisite/connections/session adodb-sessions.oracle.clob.sql
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\adodb-sessions.oracle.sql --> 205.237.194.204 /var/www/minisite/connections/session adodb-sessions.oracle.sql
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\crypt.inc.php --> 205.237.194.204 /var/www/minisite/connections/session crypt.inc.php
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\session_schema.xml --> 205.237.194.204 /var/www/minisite/connections/session session_schema.xml
+2008.05.31 16:45 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\session\session_schema2.xml --> 205.237.194.204 /var/www/minisite/connections/session session_schema2.xml
+2008.06.02 10:40 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\WS_FTP.LOG <-- DIALER /var/www/minisite/connections/session WS_FTP.LOG
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-compress-bzip2.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-compress-bzip2.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-compress-gzip.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-compress-gzip.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-cryptsession.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-cryptsession.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-cryptsession2.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-cryptsession2.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-encrypt-mcrypt.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-encrypt-mcrypt.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-encrypt-md5.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-encrypt-md5.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-encrypt-secret.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-encrypt-secret.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-encrypt-sha1.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-encrypt-sha1.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-sess.txt --> 205.237.194.206 /var/www/minisite/connections/session adodb-sess.txt
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-session-clob.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-session-clob.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-session-clob2.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-session-clob2.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-session.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-session.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-session2.php --> 205.237.194.206 /var/www/minisite/connections/session adodb-session2.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-sessions.mysql.sql --> 205.237.194.206 /var/www/minisite/connections/session adodb-sessions.mysql.sql
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-sessions.oracle.clob.sql --> 205.237.194.206 /var/www/minisite/connections/session adodb-sessions.oracle.clob.sql
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\adodb-sessions.oracle.sql --> 205.237.194.206 /var/www/minisite/connections/session adodb-sessions.oracle.sql
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\crypt.inc.php --> 205.237.194.206 /var/www/minisite/connections/session crypt.inc.php
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\session_schema.xml --> 205.237.194.206 /var/www/minisite/connections/session session_schema.xml
+2008.06.06 11:30 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\session\session_schema2.xml --> 205.237.194.206 /var/www/minisite/connections/session session_schema2.xml

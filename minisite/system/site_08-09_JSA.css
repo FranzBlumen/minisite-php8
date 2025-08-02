@@ -1,0 +1,207 @@
+/* NEWBOT */
+
+body {margin:0; padding:0; text-align:center; background: url(images/bkg.jpg) repeat-x; background-color:#E1DFE0}
+
+#header {text-align:center; margin:auto; width:965px; height:161px}
+#bar-rsrch {text-align:center; margin:auto; width:965px; height:17px; background:url(images/bar-rsrch.gif) repeat-x top}
+#container {text-align:center; margin:auto; width:965px;}
+
+/* HEADER */
+
+#header-l {text-align:center; width:225px; height:129px; float:left; margin-top:33px}
+#header-r {text-align:right; width:725px; height:40px; float:right; margin-right:8px; margin-top:56px}
+
+#bar-m-rsrch {text-align:center; margin:auto; width:725px; height:17px; background:url(images/bar-rsrch.gif) repeat-x top; clear:both}
+
+#menu {text-align:center; width:500px; height:30px; margin-left:112px; *margin-left:0px; float:right}
+#menu-i {text-align:right; height:20px; margin-left:10px; margin-right:10px; float:left; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#FFF; font-weight:bold; line-height:21px}
+
+#menu-i a{
+	color:#FFFFFF;
+	text-decoration:none;
+}
+
+#menu-i-lang {text-align:right; height:20px; margin-left:10px; margin-right:10px; float:left; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#3C3C3C; font-weight:bolder; line-height:21px}
+
+#menu-i-lang a{
+	color:#3C3C3C;
+	text-decoration:none;
+}
+
+#esp-hd-right{text-align:center; width:310px; height:226px; background:url(images/esp-bienvenido.png) no-repeat top; float:right }
+
+#hd-r-user {text-align:left; width:246px; height:40px; margin-top:55px; margin-left:32px; *margin-left:0px; line-height:38px;}
+.user { font-family:Arial, Helvetica, sans-serif; font-size:22px; color:#FFF}
+.w12 { font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#FFF}
+.g12 { font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#808080}
+
+#hd-left{text-align:center; width:620px; height:226px; float:right;}
+
+/* BOX-right NEW */
+
+#right{text-align:center; width:310px; float:right;}
+
+#right2{text-align:center; height:100px; float:right;}
+
+#box-right0{text-align:center; width:312px; height:7px; background:url(images/bkg-box310.png) no-repeat top right;}
+#box-right{text-align:center; width:310px; background:url(images/bkg-box.jpg) repeat-x top; background-color:#E1DFE0; border-left:1px solid #E1DFE0; border-right:1px solid #E1DFE0; border-bottom:1px solid #E1DFE0; border-top:0px solid #E1DFE0;}
+
+#box-r-tit {text-align:left; width:246px; height:33px; margin-left:32px; margin-top:27px; float:left}
+#box-r-bar-dots {text-align:center; width:246px; height:17px; margin-left:32px; *margin-left:0px; background:url(images/bar-dots.gif) repeat-x top; clear:both}
+
+#tb {width:246px; border:0; cellspacing:0; cellpadding:0; align:center; text-align:left; margin-left:32px; *margin-left:0px}
+
+#box-cyan{width:14px; height:14px; background-color:#00B8E0; border:1px solid #DBDBDB;}
+#box-red{width:14px; height:14px; background-color:#EB2629; border:1px solid #DBDBDB;}
+#box-oran{width:14px; height:14px; background-color:#F28000; border:1px solid #DBDBDB;}
+#box-green{width:14px; height:14px; background-color:#61BF1A; border:1px solid #DBDBDB;}
+
+#select {margin-top: 5px; width:200px; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333}
+
+/* BOX-left NEW */
+
+#left{text-align:center; width:620px; height:100px; float:left;}
+
+#left2{text-align:center; width:620px; float:left;}
+
+#box-left0{text-align:center; width:622px; height:7px; background:url(images/bkg-box620.png) no-repeat top left;}
+#box-left{text-align:center; width:620px; background:url(images/bkg-box.jpg) repeat-x top; background-color:#E1DFE0; border-left:1px solid #E1DFE0; border-right:1px solid #E1DFE0; border-bottom:1px solid #E1DFE0;}
+
+#box-l-tit-l {text-align:left; width:556px; height:33px; margin-left:32px; margin-top:27px; float:left}
+#box-l-tit-r {text-align:right; width:218px; height:33px; margin-right:32px; margin-top:27px; float:right}
+
+#box-l-bar-dots {text-align:center; width:556px; height:17px; margin-left:32px; *margin-left:0px; background:url(images/bar-dots.gif) repeat-x top; clear:both}
+
+#box-l-tit-la {text-align:left; width:338px; height:30px; margin-left:32px; float:left; line-height:30px}
+#box-r-tit-ra {text-align:right; width:218px; height:30px; margin-right:32px; float:right; line-height:30px}
+
+#box-graf {text-align:center; width:588px; margin-left:16px; *margin-left:0px; margin-top:10px; clear:both; border:1px solid #E1DFE0; background-color:#FFF}
+
+#box-r-tit-lb {text-align:left; width:338px; height:30px; margin-top:10px; margin-left:16px; float:left; line-height:30px}
+#box-r-tit-rb {text-align:right; width:218px; height:30px; margin-top:10px; margin-right:16px; float:right; line-height:30px}
+
+#box-r-l {text-align:left; width:354px; height:33px; margin-top:10px; float:left}
+#box-r-r {text-align:right; width:234px; height:33px; margin-top:10px; float:right}
+
+#box-r-tb {width:228px; height:280px; margin-left:10px; float:left}
+#box-r-gr {width:350px; float:right}
+
+
+/* FONTS */
+
+.g10 {font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333}
+.g10b {font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333; font-weight:bold}
+.g11 {font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333}
+.g11b {font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; font-weight:bold}
+.g12 {font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#333;}
+.g12b {font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#333; font-weight:bold}
+.g14 {font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#333;}
+
+.orang18 {font-family:Arial, Helvetica, sans-serif; font-size:18px; color:#F28000;}
+.orang12b {font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#F28000; font-weight:bold}
+.w11 { font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#FFF}
+
+/* FOOTER */
+
+#bar-f {text-align:center; margin:auto; width:965px; height:17px; background:url(images/bar-lin.gif) repeat-x top; clear:both; margin-top:20px}
+#footer {text-align:left; margin:auto; width:899px; height:52px;}
+
+
+/* SITE - DOWNLOADS */
+
+.td-tit2 {height:30px; line-height:30px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#F28000; }
+.td-list{height:15px; line-height:15px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; padding-left:10px}
+.pad10 {padding-top:10px}
+.dots {background:url(images/bar-dots.gif) repeat-x center}
+
+
+/* SITE - CONTACTO */
+
+#box-l-txt {text-align:left; width:556px; margin-left:32px; *margin-left:0px;}
+
+#box-l-txt-1 {width:254px; float:left; text-align:left;}
+#box-l-txt-2 {width:254px; float:right; text-align:left;}
+
+#box-l-txt-foto {width:254px; height:118px; border:1px solid #D9D9D9;}
+.o11b {height:30px; line-height:30px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#F28000; font-weight:bold}
+
+
+/* SITE - INSTITUCIONAL */
+
+#i-box-l-txt {text-align:left; width:556px; margin-left:32px; margin-top:27px; float:left} 
+#i-box-l-txt-2 {width:274px; float:right; text-align:left;}
+#i-box-r-bar-dots {text-align:center; width:274px; height:17px; background:url(images/bar-dots.gif) repeat-x center left;}
+.mar30 {margin-top:30px}
+#box-r-txt {text-align:left; width:246px; margin-left:32px; *float:left}
+
+
+/* SITE - HOME */
+
+#h-body {margin:0; padding:0; text-align:center; background: url(images/h-bkg.jpg) repeat-x; background-color:#000}
+
+#h-titular {text-align:center; margin:auto; width:965px; height:17px; background:url(images/bar-rsrch.gif) repeat-x top}
+
+#h-box-left0{text-align:center; width:622px; height:7px; background:url(images/h-bkg-box620.png) no-repeat top left;}
+#h-box-left{text-align:center; width:620px; background:url(images/h-bkg-box.jpg) repeat-x top; background-color:#000;}
+
+#h-box-right0{text-align:center; width:310px; height:7px; background:url(images/h-bkg-box310.png) no-repeat top right;}
+#h-box-right{text-align:center; width:310px; background:url(images/h-bkg-box.jpg) repeat-x top; background-color:#000;}
+
+.h-g11 {font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#5C5D60}
+#h-bar-f {text-align:center; margin:auto; width:965px; height:17px; background:url(images/h-bar-lin.gif) repeat-x top; clear:both; margin-top:20px}
+
+.h-g11 {font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#5C5D60}
+
+#esp-h-hd-right{text-align:center; width:310px; height:226px; background:url(images/esp-login.png) no-repeat top; float:right }
+#h-box-r-bar-dots {text-align:center; width:246px; height:17px; margin-left:32px; *margin-left:0px; background:url(images/bar-dots.gif) repeat-x center; clear:both}
+
+
+/* SITE - 3 columnas */
+
+#box-l-txt-a {width:164px; text-align:left; float:left }
+#box-l-txt-b {width:164px; text-align:left; float:right }
+#box-l-txt-c {width:164px; text-align:left; margin-left: 194px; margin-right:194px}
+
+
+/* SITE - LOGIN */
+
+.lg-td-izq{height:30px; line-height:30px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#FFF; font-weight:bold; padding-right:10px}
+.lg-box {background-color:#000; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#999999; font-weight:bold; border:1px solid #878787; width:156px; height:20px; padding-left:5px; line-height:20px;}
+
+.lg-td-izq2{height:30px; line-height:30px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#CCC; font-weight:bold; padding-right:10px}
+
+
+/* SITE - INGLES */
+
+#eng-hd-right{text-align:center; width:310px; height:226px; background:url(images/eng-bienvenido.png) no-repeat top; float:right }
+#eng-h-hd-right{text-align:center; width:310px; height:226px; background:url(images/eng-login.png) no-repeat top; float:right }
+
+
+/* GRAFIC'S DATA */
+
+#gd-1a{float:left; width:85px; height:18px; border-bottom:1px solid #DBDBDB; line-height:20px; margin:3px; margin-left:10px; text-align:left; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; font-weight:bold}
+#gd-1b{float:left; width:45px; height:18px; border-bottom:1px solid #DBDBDB; line-height:20px; margin:3px; text-align:left; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; font-weight:bold}
+#gd-1c{float:left; width:45px; height:18px; border-bottom:1px solid #DBDBDB; line-height:20px; margin:3px; text-align:right; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; font-weight:bold}
+
+#gd-2a{float:left; width:85px; height:14px; line-height:20px; margin:3px; margin-left:10px; text-align:left; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333; font-weight:bold}
+#gd-2b{float:left; width:45px; height:14px; line-height:20px; margin:3px; text-align:right; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333}
+#gd-2c{float:left; width:45px; height:14px; line-height:20px; margin:3px; text-align:right; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333}
+
+#gd-3{float:left; width:217px; height:24px; line-height:20px; margin:3px; margin-top:1px; text-align:center; border:1px solid #DBDBDB;}
+#gd-3-tb {width:214px; border:0; cellspacing:0; cellpadding:2px;}
+
+#gd-4{float:left; width:217px; height:14px; line-height:20px; margin:3px; margin-top:10px; text-align:center;}
+
+
+/* NEWBOT - GRAFICADO */
+
+#gr-hd-left{text-align:center; width:310px; height:226px; background:url(images/bienvenido.jpg) no-repeat top }
+#gr-left2{text-align:center; float:left;}
+#gr-hd-l-user {text-align:left; width:246px; height:40px; margin-left:32px; *margin-left:0px; line-height:38px; padding-top:55px}
+#gr-box-r-gr {width:500px;}
+
+
+/* NEWBOT - MI CUENTA*/
+
+.box {font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333; font-weight:bold; border:1px solid #878787; width:236px; height:15px; padding-left:5px}
+.td-izq{width:200px; height:30px; line-height:30px; align:right; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#333; padding-right:10px}

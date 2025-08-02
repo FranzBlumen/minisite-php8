@@ -1,0 +1,1 @@
+<? header("location:system/index.php"); ?>

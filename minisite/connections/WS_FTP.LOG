@@ -1,0 +1,136 @@
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-active-record.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-active-record.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-csvlib.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-csvlib.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-datadict.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-datadict.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-error.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-error.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorhandler.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-errorhandler.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorpear.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-errorpear.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-exceptions.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-exceptions.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-iterator.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-iterator.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-lib.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-lib.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-memcache.lib.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-memcache.lib.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pager.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-pager.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pear.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-pear.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-perf.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-perf.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-php4.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-php4.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-time.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-time.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-xmlschema.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema03.inc.php <-- LF PRODUCCION /var/www/html/connections adodb-xmlschema03.inc.php
+2008.04.02 11:49 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb.inc.php <-- LF PRODUCCION /var/www/html/connections adodb.inc.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\license.txt <-- LF PRODUCCION /var/www/html/connections license.txt
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\pivottable.inc.php <-- LF PRODUCCION /var/www/html/connections pivottable.inc.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\readme.txt <-- LF PRODUCCION /var/www/html/connections readme.txt
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\rsfilter.inc.php <-- LF PRODUCCION /var/www/html/connections rsfilter.inc.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\server.php <-- LF PRODUCCION /var/www/html/connections server.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\toexport.inc.php <-- LF PRODUCCION /var/www/html/connections toexport.inc.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\tohtml.inc.php <-- LF PRODUCCION /var/www/html/connections tohtml.inc.php
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema.dtd <-- LF PRODUCCION /var/www/html/connections xmlschema.dtd
+2008.04.02 11:50 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema03.dtd <-- LF PRODUCCION /var/www/html/connections xmlschema03.dtd
+2008.04.02 12:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-active-record.inc.php --> www.drsugar.net /www/site/connections adodb-active-record.inc.php
+2008.04.02 12:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-csvlib.inc.php --> www.drsugar.net /www/site/connections adodb-csvlib.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-datadict.inc.php --> www.drsugar.net /www/site/connections adodb-datadict.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-error.inc.php --> www.drsugar.net /www/site/connections adodb-error.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorhandler.inc.php --> www.drsugar.net /www/site/connections adodb-errorhandler.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorpear.inc.php --> www.drsugar.net /www/site/connections adodb-errorpear.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-exceptions.inc.php --> www.drsugar.net /www/site/connections adodb-exceptions.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-iterator.inc.php --> www.drsugar.net /www/site/connections adodb-iterator.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-lib.inc.php --> www.drsugar.net /www/site/connections adodb-lib.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-memcache.lib.inc.php --> www.drsugar.net /www/site/connections adodb-memcache.lib.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pager.inc.php --> www.drsugar.net /www/site/connections adodb-pager.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pear.inc.php --> www.drsugar.net /www/site/connections adodb-pear.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-perf.inc.php --> www.drsugar.net /www/site/connections adodb-perf.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-php4.inc.php --> www.drsugar.net /www/site/connections adodb-php4.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-time.inc.php --> www.drsugar.net /www/site/connections adodb-time.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema.inc.php --> www.drsugar.net /www/site/connections adodb-xmlschema.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema03.inc.php --> www.drsugar.net /www/site/connections adodb-xmlschema03.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb.inc.php --> www.drsugar.net /www/site/connections adodb.inc.php
+2008.04.02 12:33 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\license.txt --> www.drsugar.net /www/site/connections license.txt
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\pivottable.inc.php --> www.drsugar.net /www/site/connections pivottable.inc.php
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\readme.txt --> www.drsugar.net /www/site/connections readme.txt
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\rsfilter.inc.php --> www.drsugar.net /www/site/connections rsfilter.inc.php
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\server.php --> www.drsugar.net /www/site/connections server.php
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\toexport.inc.php --> www.drsugar.net /www/site/connections toexport.inc.php
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\tohtml.inc.php --> www.drsugar.net /www/site/connections tohtml.inc.php
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\WS_FTP.LOG --> www.drsugar.net /www/site/connections WS_FTP.LOG
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema.dtd --> www.drsugar.net /www/site/connections xmlschema.dtd
+2008.04.02 12:34 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema03.dtd --> www.drsugar.net /www/site/connections xmlschema03.dtd
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-active-record.inc.php --> 66.96.238.88 /connections adodb-active-record.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-csvlib.inc.php --> 66.96.238.88 /connections adodb-csvlib.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-datadict.inc.php --> 66.96.238.88 /connections adodb-datadict.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-error.inc.php --> 66.96.238.88 /connections adodb-error.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorhandler.inc.php --> 66.96.238.88 /connections adodb-errorhandler.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-errorpear.inc.php --> 66.96.238.88 /connections adodb-errorpear.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-exceptions.inc.php --> 66.96.238.88 /connections adodb-exceptions.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-iterator.inc.php --> 66.96.238.88 /connections adodb-iterator.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-lib.inc.php --> 66.96.238.88 /connections adodb-lib.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-memcache.lib.inc.php --> 66.96.238.88 /connections adodb-memcache.lib.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pager.inc.php --> 66.96.238.88 /connections adodb-pager.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-pear.inc.php --> 66.96.238.88 /connections adodb-pear.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-perf.inc.php --> 66.96.238.88 /connections adodb-perf.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-php4.inc.php --> 66.96.238.88 /connections adodb-php4.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-time.inc.php --> 66.96.238.88 /connections adodb-time.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema.inc.php --> 66.96.238.88 /connections adodb-xmlschema.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb-xmlschema03.inc.php --> 66.96.238.88 /connections adodb-xmlschema03.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\adodb.inc.php --> 66.96.238.88 /connections adodb.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\license.txt --> 66.96.238.88 /connections license.txt
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\pivottable.inc.php --> 66.96.238.88 /connections pivottable.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\readme.txt --> 66.96.238.88 /connections readme.txt
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\rsfilter.inc.php --> 66.96.238.88 /connections rsfilter.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\server.php --> 66.96.238.88 /connections server.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\toexport.inc.php --> 66.96.238.88 /connections toexport.inc.php
+2008.05.17 16:17 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\tohtml.inc.php --> 66.96.238.88 /connections tohtml.inc.php
+2008.05.17 16:18 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\WS_FTP.LOG --> 66.96.238.88 /connections WS_FTP.LOG
+2008.05.17 16:18 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema.dtd --> 66.96.238.88 /connections xmlschema.dtd
+2008.05.17 16:18 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar\site2\connections\xmlschema03.dtd --> 66.96.238.88 /connections xmlschema03.dtd
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-active-record.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-active-record.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-csvlib.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-csvlib.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-datadict.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-datadict.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-error.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-error.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-errorhandler.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-errorhandler.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-errorpear.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-errorpear.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-exceptions.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-exceptions.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-iterator.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-iterator.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-lib.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-lib.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-memcache.lib.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-memcache.lib.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-pager.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-pager.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-pear.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-pear.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-perf.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-perf.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-php4.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-php4.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-time.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-time.inc.php
+2008.05.31 16:46 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-xmlschema.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-xmlschema.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb-xmlschema03.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb-xmlschema03.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\adodb.inc.php --> 205.237.194.204 /var/www/minisite/connections adodb.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\license.txt --> 205.237.194.204 /var/www/minisite/connections license.txt
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\pivottable.inc.php --> 205.237.194.204 /var/www/minisite/connections pivottable.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\readme.txt --> 205.237.194.204 /var/www/minisite/connections readme.txt
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\rsfilter.inc.php --> 205.237.194.204 /var/www/minisite/connections rsfilter.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\server.php --> 205.237.194.204 /var/www/minisite/connections server.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\toexport.inc.php --> 205.237.194.204 /var/www/minisite/connections toexport.inc.php
+2008.05.31 16:47 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\sugar2\site\connections\tohtml.inc.php --> 205.237.194.204 /var/www/minisite/connections tohtml.inc.php
+2008.06.02 10:42 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\WS_FTP.LOG <-- DIALER /var/www/minisite/connections WS_FTP.LOG
+2008.06.02 10:42 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\xmlschema.dtd <-- DIALER /var/www/minisite/connections xmlschema.dtd
+2008.06.02 10:42 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\xmlschema03.dtd <-- DIALER /var/www/minisite/connections xmlschema03.dtd
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-active-record.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-active-record.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-csvlib.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-csvlib.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-datadict.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-datadict.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-error.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-error.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-errorhandler.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-errorhandler.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-errorpear.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-errorpear.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-exceptions.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-exceptions.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-iterator.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-iterator.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-lib.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-lib.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-memcache.lib.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-memcache.lib.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-pager.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-pager.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-pear.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-pear.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-perf.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-perf.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-php4.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-php4.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-time.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-time.inc.php
+2008.06.06 11:31 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-xmlschema.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-xmlschema.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb-xmlschema03.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb-xmlschema03.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\adodb.inc.php --> 205.237.194.206 /var/www/minisite/connections adodb.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\license.txt --> 205.237.194.206 /var/www/minisite/connections license.txt
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\pivottable.inc.php --> 205.237.194.206 /var/www/minisite/connections pivottable.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\readme.txt --> 205.237.194.206 /var/www/minisite/connections readme.txt
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\rsfilter.inc.php --> 205.237.194.206 /var/www/minisite/connections rsfilter.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\server.php --> 205.237.194.206 /var/www/minisite/connections server.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\toexport.inc.php --> 205.237.194.206 /var/www/minisite/connections toexport.inc.php
+2008.06.06 11:32 B C:\Archivos de programa\EasyPHP1-8\www\sofwaretech\dialer4\minisite\connections\tohtml.inc.php --> 205.237.194.206 /var/www/minisite/connections tohtml.inc.php
